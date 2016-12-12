@@ -1,0 +1,11 @@
+# Pages:
+- [Connect RPi to SparkNet](connect rpi to sparknet)
+- [RPi Setup](rpi setup)
+- [Sensor Output](sensor output)
+- [Sensors Used](sensors used)
+- [Digital Ocean Server](digital ocean server)
+- [Splunk Forwarder on RPi](splunk forwarder on rpi)
+- [Telegraf, InfluxDB and Grafana Installation](telegraf, inflluxdb and grafana installation)
+- [UFW Server Settings](ufw server settings)
+- [Send Data from RPi](send data from rpi)
+- [Lux Sensor Comparison](Lux Sensor Comparison)
