@@ -6,5 +6,5 @@
 |office|565|346.5|
 |covered| 0  | -3.5|
 |phone light|2684 |2066|
-                                                                                                                         *values measured in lux
+*values measured in lux
 
